@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:05:07.051103Z",
+  "generated_at": "2026-12-12T07:45:06.701551Z",
   "version": "2.0",
   "api_version": "v1",
   "system": {
@@ -19,10 +19,10 @@
     "filtered_malicious": {
       "name": "Filtered Malicious IPs",
       "category": "Production",
-      "count": 412940,
+      "count": 413056,
       "size": "5.6 MB",
-      "size_bytes": 5874475,
-      "last_updated": "2026-12-12 17:16 UTC",
+      "size_bytes": 5876017,
+      "last_updated": "2026-12-12 18:16 UTC",
       "file_path": "filtered_malicious_iplist.txt",
       "download_url": "https://spydisec.com/filtered_malicious_iplist.txt",
       "format": "text/plain",
@@ -35,7 +35,7 @@
       "count": 203,
       "size": "3.1 KB",
       "size_bytes": 3179,
-      "last_updated": "2026-12-12 17:16 UTC",
+      "last_updated": "2026-12-12 18:16 UTC",
       "file_path": "master_malicious_iplist.txt",
       "download_url": "https://spydisec.com/master_malicious_iplist.txt",
       "format": "text/plain",
@@ -115,7 +115,7 @@
       "count": 4237173,
       "size": "78.1 MB",
       "size_bytes": 81870853,
-      "last_updated": "2026-12-12 17:13 UTC",
+      "last_updated": "2026-12-12 18:13 UTC",
       "download_url": "https://spydisec.com/maliciousblocklist.txt",
       "format": "text/plain",
       "line_format": "one_domain_per_line",
@@ -129,7 +129,7 @@
       "count": 1841649,
       "size": "36.3 MB",
       "size_bytes": 38058217,
-      "last_updated": "2026-12-12 17:13 UTC",
+      "last_updated": "2026-12-12 18:13 UTC",
       "download_url": "https://spydisec.com/spamblocklist.txt",
       "format": "text/plain",
       "line_format": "one_domain_per_line",
@@ -143,7 +143,7 @@
       "count": 574863,
       "size": "12.0 MB",
       "size_bytes": 12588196,
-      "last_updated": "2026-12-12 17:13 UTC",
+      "last_updated": "2026-12-12 18:13 UTC",
       "download_url": "https://spydisec.com/adsblocklist.txt",
       "format": "text/plain",
       "line_format": "one_domain_per_line",
@@ -157,7 +157,7 @@
       "count": 9725940,
       "size": "188.9 MB",
       "size_bytes": 198070917,
-      "last_updated": "2026-12-12 17:13 UTC",
+      "last_updated": "2026-12-12 18:13 UTC",
       "download_url": "https://spydisec.com/permanentMaliciousDomainList.txt",
       "format": "text/plain",
       "line_format": "one_domain_per_line",
@@ -188,7 +188,7 @@
       "count": 1934,
       "size": "27.5 KB",
       "size_bytes": 28194,
-      "last_updated": "2026-12-12 17:16 UTC",
+      "last_updated": "2026-12-12 18:16 UTC",
       "download_url": "https://spydisec.com/high_confidence_limited.txt",
       "format": "text/plain",
       "confidence_score": "High",
@@ -202,7 +202,7 @@
       "count": 9605,
       "size": "134.5 KB",
       "size_bytes": 137722,
-      "last_updated": "2026-12-12 17:16 UTC",
+      "last_updated": "2026-12-12 18:16 UTC",
       "download_url": "https://spydisec.com/high_confidence_unlimited.txt",
       "format": "text/plain",
       "confidence_score": "High",
@@ -216,7 +216,7 @@
       "count": 25124,
       "size": "352.1 KB",
       "size_bytes": 360520,
-      "last_updated": "2026-12-12 17:16 UTC",
+      "last_updated": "2026-12-12 18:16 UTC",
       "download_url": "https://spydisec.com/medium_confidence_limited.txt",
       "format": "text/plain",
       "confidence_score": "Medium",
@@ -230,7 +230,7 @@
       "count": 25124,
       "size": "352.1 KB",
       "size_bytes": 360522,
-      "last_updated": "2026-12-12 17:16 UTC",
+      "last_updated": "2026-12-12 18:16 UTC",
       "download_url": "https://spydisec.com/medium_confidence_unlimited.txt",
       "format": "text/plain",
       "confidence_score": "Medium",
@@ -244,7 +244,7 @@
       "count": 126654,
       "size": "1.7 MB",
       "size_bytes": 1806005,
-      "last_updated": "2026-12-12 17:16 UTC",
+      "last_updated": "2026-12-12 18:16 UTC",
       "download_url": "https://spydisec.com/low_confidence.txt",
       "format": "text/plain",
       "confidence_score": "Low",
@@ -258,7 +258,7 @@
       "count": 126654,
       "size": "1.7 MB",
       "size_bytes": 1805994,
-      "last_updated": "2026-12-12 17:16 UTC",
+      "last_updated": "2026-12-12 18:16 UTC",
       "download_url": "https://spydisec.com/fullIPblocklist.txt",
       "format": "text/plain",
       "confidence_score": "Research",
@@ -272,7 +272,7 @@
       "count": 963115,
       "size": "13.3 MB",
       "size_bytes": 13965441,
-      "last_updated": "2026-12-12 17:16 UTC",
+      "last_updated": "2026-12-12 18:16 UTC",
       "download_url": "https://spydisec.com/permanentfullIPblocklist.txt",
       "format": "text/plain",
       "confidence_score": "Archive",
@@ -281,7 +281,7 @@
     }
   },
   "totals": {
-    "total_ips": 757510,
+    "total_ips": 757626,
     "total_domains": 17349214,
     "total_c2_ips": 26061,
     "removed_ips": 5126,
@@ -290,10 +290,10 @@
     "medium_confidence_ips": 50248,
     "low_confidence_ips": 126654,
     "total_files": 19,
-    "total_size_bytes": 378473981
+    "total_size_bytes": 378475523
   },
   "diff": {
-    "timestamp": "2026-12-12T07:05:13.757710Z",
+    "timestamp": "2026-12-12T07:45:12.031147Z",
     "ip": {
       "added": 0,
       "removed": 0,
@@ -304,7 +304,7 @@
     },
     "domains": {
       "malicious": {
-        "added": 64,
+        "added": 0,
         "removed": 0
       },
       "spam": {
@@ -320,12 +320,6 @@
   "history": {
     "note": "Recent data points. Full history available via D1 API or dashboard.",
     "recent_24h": [
-      {
-        "timestamp": "2026-12-11T07:17:07.584852Z",
-        "total_ips": 757771,
-        "total_domains": 17340824,
-        "high_confidence_ips": 11539
-      },
       {
         "timestamp": "2026-12-11T08:17:09.486337Z",
         "total_ips": 758171,
@@ -461,6 +455,12 @@
       {
         "timestamp": "2026-12-12T06:17:17.643920Z",
         "total_ips": 757510,
+        "total_domains": 17349214,
+        "high_confidence_ips": 11539
+      },
+      {
+        "timestamp": "2026-12-12T07:17:00.552922Z",
+        "total_ips": 757626,
         "total_domains": 17349214,
         "high_confidence_ips": 11539
       }
