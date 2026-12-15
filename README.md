@@ -36,7 +36,7 @@ Open `http://<server-ip>:6969`, enable sources, rotate a Feed Token on **Outputs
 
 Comprehensive threat intelligence blocklists aggregated from multiple OSINT sources, honeypot networks, and C2 trackers. Multi-source validation, confidence-based tiers, and CDN-aware whitelisting.
 
-**📑 Quick Links:** [ThreatCull](#-migrating-to-threatcull) • [IP Blocklists](#-ip-blocklists) • [Domain Blocklists](#-domain-blocklists) • [Sources](#%EF%B8%8F-tracked-threats--source-list) • [Credits](#-acknowledgements)
+**📑 Quick Links:** [ThreatCull](#-migrating-to-threatcull) • [IP Blocklists](#-ip-blocklists) • [Domain Blocklists](#-domain-blocklists) • [Sources](#%EF%B8%8F-sources) • [Credits](#-acknowledgements)
 
 > ⚠️ **License Notice**: Each OSINT feed is governed by its own terms. Users must review original source documentation for specific licensing details.
 
@@ -85,7 +85,6 @@ Comprehensive threat intelligence blocklists aggregated from multiple OSINT sour
 | 🛡️ **Security** | Malicious Domains | [📥 Download](https://spydisec.com/maliciousblocklist.txt) |
 | 📧 **Spam** | Spam/Scam/Abuse Domains | [📥 Download](https://spydisec.com/spamblocklist.txt) |
 | 📺 **Privacy** | Ads & Tracking Domains | [📥 Download](https://spydisec.com/adsblocklist.txt) |
-| 🗄️ **Archive** | Permanent Domains (Append-Only) | [📥 Download](https://spydisec.com/permanentMaliciousDomainList.txt) |
 ---
 
 ### 📁 Whitelisting
@@ -103,106 +102,11 @@ Comprehensive threat intelligence blocklists aggregated from multiple OSINT sour
 
 ---
 
-## 🕵️ Tracked Threats & Source list
+## 🕵️ Sources
 
-1. Actively monitored infrastructure across 50+ threat actors:
+The source catalog now lives in [ThreatCull](https://github.com/spydisec/threatcull/blob/main/docs/CATALOG.md), which tracks the current upstream feeds and their licences. The list that used to be here had gone stale.
 
-<details>
-<summary>🔍 Expand Threat Catalog</summary>
-
-| C2s | Malware | Botnets |
-|-----|---------|---------|
-| Cobalt Strike | AcidRain Stealer | 7777 |
-| Metasploit Framework | Misha Stealer (AKA Grand Misha) | BlackNET |
-| Covenant | Patriot Stealer | Doxerina |
-| Mythic | RAXNET Bitcoin Stealer | Scarab |
-| Brute Ratel C4 | Titan Stealer | 63256 |
-| Posh | Collector Stealer | Kaiji |
-| Sliver | Mystic Stealer | MooBot |
-| Deimos | Gotham Stealer | Mozi |
-| PANDA | Meduza Stealer | |
-| NimPlant C2 | Quasar RAT | |
-| Havoc C2 | ShadowPad | |
-| Caldera | AsyncRAT | |
-| Empire | DcRat | |
-| Ares | BitRAT | |
-| Hak5 Cloud C2 | DarkComet Trojan | |
-| Pantegana | XtremeRAT Trojan | |
-| Supershell | NanoCore RAT Trojan | |
-| Poseidon C2 | Gh0st RAT Trojan | |
-| Viper C2 | DarkTrack RAT Trojan | |
-| Vshell | njRAT Trojan | |
-| Villain | Remcos Pro RAT Trojan | |
-| Nimplant C2 | Poison Ivy Trojan | |
-| RedGuard C2 | Orcus RAT Trojan | |
-| Oyster C2 | ZeroAccess Trojan | |
-| byob C2 | HOOKBOT Trojan | |
-| | RisePro Stealer | |
-| | NetBus Trojan | |
-| | Bandit Stealer | |
-| | Mint Stealer | |
-| | Mekotio Trojan | |
-| | Gozi Trojan | |
-| | Atlandida Stealer | |
-| | VenomRAT | |
-| | Orcus RAT | |
-| | BlackDolphin | |
-| | Artemis RAT | |
-| | Godzilla Loader | |
-| | Jinx Loader | |
-| | Netpune Loader | |
-| | SpyAgent | |
-| | SpiceRAT | |
-| | Dust RAT | |
-| | Pupy RAT | |
-| | Atomic Stealer | |
-| | Lumma Stealer | |
-| | Serpent Stealer | |
-| | Axile Stealer | |
-| | Vector Stealer | |
-| | Z3us Stealer | |
-| | Rastro Stealer | |
-| | Darkeye Stealer | |
-| | AgniStealer | |
-| | Epsilon Stealer | |
-| | Bahamut Stealer | |
-| | Unam Web Panel / SilentCryptoMiner | |
-| | Vidar Stealer | |
-| | Kraken RAT | |
-| | Bumblebee Loader | |
-| | Viper RAT | |
-| | Spectre Stealer | |
-
-</details>
-
-2. **Sources**: Curated feeds including C2 servers, honeypot data, Mass-scanners, and OSINT feeds.
-
-<details>
-<summary>📚 View Full Source List</summary>
-
-| Sources | Source URL |
-|---------|------------|
-| C2 IP Feed | [C2_iplist.txt](https://raw.githubusercontent.com/spydisec/spydithreatintel/refs/heads/main/iplist/C2IPs/osintc2feed.txt) |
-| Honeypot Master list | [honeypot_iplist.txt](https://raw.githubusercontent.com/spydisec/spydithreatintel/refs/heads/main/iplist/honeypot/honeypot_extracted_feed.txt) |
-| maltrail_scanners | [maltrail_ips.txt](https://raw.githubusercontent.com/stamparm/maltrail/master/trails/static/mass_scanner.txt) |
-| botvrij_eu | [botvrij_eu](https://www.botvrij.eu/data/ioclist.ip-dst.raw) |
-| feodotracker | [feodotracker](https://feodotracker.abuse.ch/downloads/ipblocklist.txt) |
-| feodotracker_recommended | [feodotracker_recommended](https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.txt) |
-| Blocklist_de_all | [Blocklist_de_all](https://lists.blocklist.de/lists/all.txt) |
-| ThreatView_High_Confidence | [ThreatView_High_Confidence](https://threatview.io/Downloads/IP-High-Confidence-Feed.txt) |
-| IPsumLevel_7 | [IPsumLevel7](https://raw.githubusercontent.com/stamparm/ipsum/refs/heads/master/levels/7.txt) |
-| CINS_Score | [CINS_Score](https://cinsscore.com/list/ci-badguys.txt) |
-| DigitalSide | [DigitalSide](https://osint.digitalside.it/Threat-Intel/lists/latestips.txt) |
-| duggytuxy | [duggytuxy](https://raw.githubusercontent.com/duggytuxy/malicious_ip_addresses/refs/heads/main/botnets_zombies_scanner_spam_ips.txt) |
-| etnetera.cz | [etnetera.cz](https://security.etnetera.cz/feeds/etn_aggressive.txt) |
-| emergingthreats-compromised | [ET_Comp](https://rules.emergingthreats.net/blockrules/compromised-ips.txt) |
-| greensnow.co | [greensnow.co](https://blocklist.greensnow.co/greensnow.txt) |
-| Threatfox | [Threatfox](https://threatfox.abuse.ch/export) |
-| More coming Soon! | [Future Updates](#) |
-
-</details>
-
-3. Whitelist Coverage Matrix:
+**Whitelist coverage**:
 
 <details>
 <summary>View Whitelist Sources 🛡️</summary>
