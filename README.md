@@ -9,7 +9,6 @@
 >
 > **Move to [ThreatCull](https://github.com/spydisec/threatcull).** It is the self-hosted successor to this project: the same multi-source scoring and confidence tiers, run on your own hardware, with your own sources and allowlists. See [Migrating to ThreatCull](#-migrating-to-threatcull).
 
-> 📢 **Update**: Blocklists are now served from **Cloudflare R2** for faster global delivery and reduced latency. Use the download links below instead of raw GitHub URLs.
 
 ## 🧭 Migrating to ThreatCull
 
@@ -30,31 +29,19 @@ curl -fsSLO https://raw.githubusercontent.com/spydisec/threatcull/main/docker-co
 docker compose up -d
 ```
 
-Open `http://<server-ip>:6969`, enable sources, rotate a Feed Token on **Outputs**, then point your firewall or DNS server at the feed URL instead of the `spydisec.com` lists below. Full docs: [ThreatCull README](https://github.com/spydisec/threatcull#readme).
+Open `http://<server-ip>:6969`, enable sources, rotate a Feed Token on **Outputs**, then point your firewall or DNS server at the feed URL instead of the old `spydisec.com` lists. Full docs: [ThreatCull README](https://github.com/spydisec/threatcull#readme).
 
 ## 🚀 About
 
 Comprehensive threat intelligence blocklists aggregated from multiple OSINT sources, honeypot networks, and C2 trackers. Multi-source validation, confidence-based tiers, and CDN-aware whitelisting.
 
-**📑 Quick Links:** [ThreatCull](#-migrating-to-threatcull) • [IP Blocklists](#-ip-blocklists) • [Domain Blocklists](#-domain-blocklists) • [Sources](#%EF%B8%8F-sources) • [Credits](#-acknowledgements)
+**📑 Quick Links:** [ThreatCull](#-migrating-to-threatcull) • [Confidence scoring](#-confidence-scoring) • [Whitelisting](#-whitelisting) • [Sources](#%EF%B8%8F-sources) • [Credits](#-acknowledgements)
 
 > ⚠️ **License Notice**: Each OSINT feed is governed by its own terms. Users must review original source documentation for specific licensing details.
 
 ---
 
-## 🔥 IP Blocklists
-
-*Confidence-based tiers with multi-source validation*
-
-| Tier | Blocklist | Download |
-|:----:|-----------|:--------:|
-| 🎯 **High** | High Confidence (Limited ~5K) | [📥 Download](https://spydisec.com/high_confidence_limited.txt) |
-| 🎯 **High** | High Confidence (Unlimited) | [📥 Download](https://spydisec.com/high_confidence_unlimited.txt) |
-| ⚖️ **Medium** | Medium Confidence (Limited ~25K) | [📥 Download](https://spydisec.com/medium_confidence_limited.txt) |
-| ⚖️ **Medium** | Medium Confidence (Unlimited) | [📥 Download](https://spydisec.com/medium_confidence_unlimited.txt) |
-| 🔬 **Low** | Low Confidence (All Others) | [📥 Download](https://spydisec.com/low_confidence.txt) |
-| 📊 **Research** | Full Research Blocklist | [📥 Download](https://spydisec.com/fullIPblocklist.txt) |
-| 🗄️ **Archive** | Permanent (Append-Only) | [📥 Download](https://spydisec.com/permanentfullIPblocklist.txt) |
+## 🔥 Confidence scoring
 
 <details>
 <summary>🔍 <strong>Confidence Scoring Details</strong></summary>
@@ -76,18 +63,7 @@ Comprehensive threat intelligence blocklists aggregated from multiple OSINT sour
 
 ---
 
-## 🌐 Domain Blocklists
-
-*Independent category processing - import any/all into Pi-hole/AdGuard*
-
-| Category | Blocklist | Download |
-|:--------:|-----------|:--------:|
-| 🛡️ **Security** | Malicious Domains | [📥 Download](https://spydisec.com/maliciousblocklist.txt) |
-| 📧 **Spam** | Spam/Scam/Abuse Domains | [📥 Download](https://spydisec.com/spamblocklist.txt) |
-| 📺 **Privacy** | Ads & Tracking Domains | [📥 Download](https://spydisec.com/adsblocklist.txt) |
----
-
-### 📁 Whitelisting
+## 📁 Whitelisting
 
 **Reduce false positives using these curated lists:**
 
