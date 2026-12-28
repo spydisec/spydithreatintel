@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:55:09.738921Z",
+  "generated_at": "2026-12-28T12:55:14.264406Z",
   "version": "2.0",
   "api_version": "v1",
   "system": {
@@ -19,10 +19,10 @@
     "filtered_malicious": {
       "name": "Filtered Malicious IPs",
       "category": "Production",
-      "count": 432900,
+      "count": 432759,
       "size": "5.9 MB",
-      "size_bytes": 6162563,
-      "last_updated": "2026-12-27 23:16 UTC",
+      "size_bytes": 6160203,
+      "last_updated": "2026-12-28 23:16 UTC",
       "file_path": "filtered_malicious_iplist.txt",
       "download_url": "https://spydisec.com/filtered_malicious_iplist.txt",
       "format": "text/plain",
@@ -35,7 +35,7 @@
       "count": 203,
       "size": "3.1 KB",
       "size_bytes": 3179,
-      "last_updated": "2026-12-27 23:16 UTC",
+      "last_updated": "2026-12-28 23:16 UTC",
       "file_path": "master_malicious_iplist.txt",
       "download_url": "https://spydisec.com/master_malicious_iplist.txt",
       "format": "text/plain",
@@ -45,10 +45,10 @@
     "c2_tracker": {
       "name": "C2 Infrastructure",
       "category": "Specialized",
-      "count": 26194,
-      "size": "366.5 KB",
-      "size_bytes": 375321,
-      "last_updated": "2026-12-27 22:27 UTC",
+      "count": 26205,
+      "size": "366.7 KB",
+      "size_bytes": 375481,
+      "last_updated": "2026-12-28 22:27 UTC",
       "file_path": "master_c2_iplist.txt",
       "download_url": "https://spydisec.com/master_c2_iplist.txt",
       "format": "text/plain",
@@ -87,7 +87,7 @@
       "count": 131149,
       "size": "1.8 MB",
       "size_bytes": 1879440,
-      "last_updated": "2026-12-27 22:25 UTC",
+      "last_updated": "2026-12-28 22:25 UTC",
       "file_path": "osinthoneypotfeed.txt",
       "download_url": "https://spydisec.com/osinthoneypotfeed.txt",
       "format": "text/plain",
@@ -112,10 +112,10 @@
     "malicious": {
       "name": "Malicious Domains",
       "category": "Security",
-      "count": 4243848,
-      "size": "78.2 MB",
-      "size_bytes": 82032296,
-      "last_updated": "2026-12-27 23:12 UTC",
+      "count": 4244923,
+      "size": "78.3 MB",
+      "size_bytes": 82062253,
+      "last_updated": "2026-12-28 23:12 UTC",
       "download_url": "https://spydisec.com/maliciousblocklist.txt",
       "format": "text/plain",
       "line_format": "one_domain_per_line",
@@ -126,10 +126,10 @@
     "spam": {
       "name": "Spam/Scam Domains",
       "category": "Communication",
-      "count": 1840846,
+      "count": 1840847,
       "size": "36.2 MB",
-      "size_bytes": 38007735,
-      "last_updated": "2026-12-27 23:12 UTC",
+      "size_bytes": 38007758,
+      "last_updated": "2026-12-28 23:13 UTC",
       "download_url": "https://spydisec.com/spamblocklist.txt",
       "format": "text/plain",
       "line_format": "one_domain_per_line",
@@ -140,10 +140,10 @@
     "ads": {
       "name": "Ads & Tracking",
       "category": "Privacy",
-      "count": 588330,
+      "count": 588301,
       "size": "12.3 MB",
-      "size_bytes": 12918336,
-      "last_updated": "2026-12-27 23:12 UTC",
+      "size_bytes": 12917660,
+      "last_updated": "2026-12-28 23:13 UTC",
       "download_url": "https://spydisec.com/adsblocklist.txt",
       "format": "text/plain",
       "line_format": "one_domain_per_line",
@@ -154,10 +154,10 @@
     "permanent": {
       "name": "Permanent Domains (Append-Only)",
       "category": "Archive",
-      "count": 9777562,
-      "size": "190.5 MB",
-      "size_bytes": 199719910,
-      "last_updated": "2026-12-27 23:13 UTC",
+      "count": 9781130,
+      "size": "190.6 MB",
+      "size_bytes": 199851772,
+      "last_updated": "2026-12-28 23:13 UTC",
       "download_url": "https://spydisec.com/permanentMaliciousDomainList.txt",
       "format": "text/plain",
       "line_format": "one_domain_per_line",
@@ -188,7 +188,7 @@
       "count": 1934,
       "size": "27.5 KB",
       "size_bytes": 28194,
-      "last_updated": "2026-12-27 23:16 UTC",
+      "last_updated": "2026-12-28 23:16 UTC",
       "download_url": "https://spydisec.com/high_confidence_limited.txt",
       "format": "text/plain",
       "confidence_score": "High",
@@ -202,7 +202,7 @@
       "count": 9605,
       "size": "134.5 KB",
       "size_bytes": 137722,
-      "last_updated": "2026-12-27 23:16 UTC",
+      "last_updated": "2026-12-28 23:16 UTC",
       "download_url": "https://spydisec.com/high_confidence_unlimited.txt",
       "format": "text/plain",
       "confidence_score": "High",
@@ -216,7 +216,7 @@
       "count": 25124,
       "size": "352.1 KB",
       "size_bytes": 360520,
-      "last_updated": "2026-12-27 23:16 UTC",
+      "last_updated": "2026-12-28 23:16 UTC",
       "download_url": "https://spydisec.com/medium_confidence_limited.txt",
       "format": "text/plain",
       "confidence_score": "Medium",
@@ -230,7 +230,7 @@
       "count": 25124,
       "size": "352.1 KB",
       "size_bytes": 360522,
-      "last_updated": "2026-12-27 23:16 UTC",
+      "last_updated": "2026-12-28 23:16 UTC",
       "download_url": "https://spydisec.com/medium_confidence_unlimited.txt",
       "format": "text/plain",
       "confidence_score": "Medium",
@@ -244,7 +244,7 @@
       "count": 126654,
       "size": "1.7 MB",
       "size_bytes": 1806005,
-      "last_updated": "2026-12-27 23:16 UTC",
+      "last_updated": "2026-12-28 23:16 UTC",
       "download_url": "https://spydisec.com/low_confidence.txt",
       "format": "text/plain",
       "confidence_score": "Low",
@@ -258,7 +258,7 @@
       "count": 126654,
       "size": "1.7 MB",
       "size_bytes": 1805994,
-      "last_updated": "2026-12-27 23:16 UTC",
+      "last_updated": "2026-12-28 23:16 UTC",
       "download_url": "https://spydisec.com/fullIPblocklist.txt",
       "format": "text/plain",
       "confidence_score": "Research",
@@ -272,7 +272,7 @@
       "count": 963115,
       "size": "13.3 MB",
       "size_bytes": 13965441,
-      "last_updated": "2026-12-27 23:16 UTC",
+      "last_updated": "2026-12-28 23:16 UTC",
       "download_url": "https://spydisec.com/permanentfullIPblocklist.txt",
       "format": "text/plain",
       "confidence_score": "Archive",
@@ -281,19 +281,19 @@
     }
   },
   "totals": {
-    "total_ips": 777603,
-    "total_domains": 17420175,
-    "total_c2_ips": 26194,
-    "removed_ips": 5237,
+    "total_ips": 777473,
+    "total_domains": 17424790,
+    "total_c2_ips": 26205,
+    "removed_ips": 5239,
     "whitelisted_cdns": 0,
     "high_confidence_ips": 11539,
     "medium_confidence_ips": 50248,
     "low_confidence_ips": 126654,
     "total_files": 19,
-    "total_size_bytes": 380854321
+    "total_size_bytes": 381013287
   },
   "diff": {
-    "timestamp": "2026-12-27T12:55:15.884319Z",
+    "timestamp": "2026-12-28T12:55:20.006791Z",
     "ip": {
       "added": 0,
       "removed": 0,
@@ -304,8 +304,8 @@
     },
     "domains": {
       "malicious": {
-        "added": 90,
-        "removed": 137
+        "added": 106,
+        "removed": 77
       },
       "spam": {
         "added": 0,
@@ -321,147 +321,147 @@
     "note": "Recent data points. Full history available via D1 API or dashboard.",
     "recent_24h": [
       {
-        "timestamp": "2026-12-26T13:17:14.993510Z",
-        "total_ips": 775210,
-        "total_domains": 17420777,
+        "timestamp": "2026-12-27T13:17:23.009923Z",
+        "total_ips": 778021,
+        "total_domains": 17420247,
         "high_confidence_ips": 11539
       },
       {
-        "timestamp": "2026-12-26T14:16:58.377183Z",
-        "total_ips": 775335,
-        "total_domains": 17420781,
+        "timestamp": "2026-12-27T14:17:13.765646Z",
+        "total_ips": 778112,
+        "total_domains": 17420382,
         "high_confidence_ips": 11539
       },
       {
-        "timestamp": "2026-12-26T15:17:04.845198Z",
-        "total_ips": 775429,
-        "total_domains": 17420837,
+        "timestamp": "2026-12-27T15:17:08.747563Z",
+        "total_ips": 778251,
+        "total_domains": 17420404,
         "high_confidence_ips": 11539
       },
       {
-        "timestamp": "2026-12-26T16:17:19.536415Z",
-        "total_ips": 775608,
-        "total_domains": 17420806,
+        "timestamp": "2026-12-27T16:17:18.389827Z",
+        "total_ips": 778646,
+        "total_domains": 17420404,
         "high_confidence_ips": 11539
       },
       {
-        "timestamp": "2026-12-26T17:17:36.628405Z",
-        "total_ips": 775773,
-        "total_domains": 17420878,
+        "timestamp": "2026-12-27T17:17:01.391091Z",
+        "total_ips": 778947,
+        "total_domains": 17420369,
         "high_confidence_ips": 11539
       },
       {
-        "timestamp": "2026-12-26T18:17:27.016068Z",
-        "total_ips": 775855,
-        "total_domains": 17421064,
+        "timestamp": "2026-12-27T18:17:16.221143Z",
+        "total_ips": 779238,
+        "total_domains": 17420487,
         "high_confidence_ips": 11539
       },
       {
-        "timestamp": "2026-12-26T19:17:03.462473Z",
-        "total_ips": 775909,
-        "total_domains": 17421072,
+        "timestamp": "2026-12-27T19:17:12.511539Z",
+        "total_ips": 779680,
+        "total_domains": 17420473,
         "high_confidence_ips": 11539
       },
       {
-        "timestamp": "2026-12-26T20:16:58.096409Z",
-        "total_ips": 776183,
-        "total_domains": 17421074,
+        "timestamp": "2026-12-27T20:17:07.662039Z",
+        "total_ips": 780026,
+        "total_domains": 17420554,
         "high_confidence_ips": 11539
       },
       {
-        "timestamp": "2026-12-26T21:17:07.742739Z",
-        "total_ips": 776326,
-        "total_domains": 17421084,
+        "timestamp": "2026-12-27T21:17:05.675164Z",
+        "total_ips": 779334,
+        "total_domains": 17420607,
         "high_confidence_ips": 11539
       },
       {
-        "timestamp": "2026-12-26T22:17:01.191374Z",
-        "total_ips": 776486,
-        "total_domains": 17421085,
+        "timestamp": "2026-12-27T22:17:08.789805Z",
+        "total_ips": 779676,
+        "total_domains": 17420576,
         "high_confidence_ips": 11539
       },
       {
-        "timestamp": "2026-12-26T23:17:08.604761Z",
-        "total_ips": 776710,
-        "total_domains": 17421024,
+        "timestamp": "2026-12-27T23:17:06.066619Z",
+        "total_ips": 779864,
+        "total_domains": 17420609,
         "high_confidence_ips": 11539
       },
       {
-        "timestamp": "2026-12-27T00:17:06.805201Z",
-        "total_ips": 775774,
-        "total_domains": 17419163,
+        "timestamp": "2026-12-28T00:17:17.036687Z",
+        "total_ips": 777000,
+        "total_domains": 17423189,
         "high_confidence_ips": 11539
       },
       {
-        "timestamp": "2026-12-27T01:17:25.275850Z",
-        "total_ips": 773930,
-        "total_domains": 17419175,
+        "timestamp": "2026-12-28T01:17:14.977555Z",
+        "total_ips": 774277,
+        "total_domains": 17423264,
         "high_confidence_ips": 11539
       },
       {
-        "timestamp": "2026-12-27T02:17:05.151355Z",
-        "total_ips": 774177,
-        "total_domains": 17419295,
+        "timestamp": "2026-12-28T02:17:08.598429Z",
+        "total_ips": 774508,
+        "total_domains": 17423218,
         "high_confidence_ips": 11539
       },
       {
-        "timestamp": "2026-12-27T03:17:04.510774Z",
-        "total_ips": 774526,
-        "total_domains": 17419300,
+        "timestamp": "2026-12-28T03:17:03.396883Z",
+        "total_ips": 774961,
+        "total_domains": 17423272,
         "high_confidence_ips": 11539
       },
       {
-        "timestamp": "2026-12-27T04:17:31.330742Z",
-        "total_ips": 774816,
-        "total_domains": 17419303,
+        "timestamp": "2026-12-28T04:17:16.747775Z",
+        "total_ips": 775291,
+        "total_domains": 17423352,
         "high_confidence_ips": 11539
       },
       {
-        "timestamp": "2026-12-27T05:17:16.754822Z",
-        "total_ips": 775139,
-        "total_domains": 17419886,
+        "timestamp": "2026-12-28T05:17:26.869447Z",
+        "total_ips": 775572,
+        "total_domains": 17424347,
         "high_confidence_ips": 11539
       },
       {
-        "timestamp": "2026-12-27T06:17:13.677167Z",
-        "total_ips": 775947,
-        "total_domains": 17419995,
+        "timestamp": "2026-12-28T06:17:16.567602Z",
+        "total_ips": 775848,
+        "total_domains": 17424366,
         "high_confidence_ips": 11539
       },
       {
-        "timestamp": "2026-12-27T07:17:26.863827Z",
-        "total_ips": 776272,
-        "total_domains": 17420056,
+        "timestamp": "2026-12-28T07:17:04.962350Z",
+        "total_ips": 776330,
+        "total_domains": 17424454,
         "high_confidence_ips": 11539
       },
       {
-        "timestamp": "2026-12-27T08:18:37.451704Z",
-        "total_ips": 776636,
-        "total_domains": 17420019,
+        "timestamp": "2026-12-28T08:18:55.720213Z",
+        "total_ips": 776585,
+        "total_domains": 17424500,
         "high_confidence_ips": 11539
       },
       {
-        "timestamp": "2026-12-27T09:17:11.489146Z",
-        "total_ips": 777014,
-        "total_domains": 17420134,
+        "timestamp": "2026-12-28T09:17:35.130797Z",
+        "total_ips": 776984,
+        "total_domains": 17424515,
         "high_confidence_ips": 11539
       },
       {
-        "timestamp": "2026-12-27T10:17:05.591612Z",
-        "total_ips": 777236,
-        "total_domains": 17420098,
+        "timestamp": "2026-12-28T10:17:11.138197Z",
+        "total_ips": 777155,
+        "total_domains": 17424586,
         "high_confidence_ips": 11539
       },
       {
-        "timestamp": "2026-12-27T11:17:06.329160Z",
-        "total_ips": 777197,
-        "total_domains": 17420134,
+        "timestamp": "2026-12-28T11:17:20.437793Z",
+        "total_ips": 777125,
+        "total_domains": 17424661,
         "high_confidence_ips": 11539
       },
       {
-        "timestamp": "2026-12-27T12:17:02.493784Z",
-        "total_ips": 777603,
-        "total_domains": 17420175,
+        "timestamp": "2026-12-28T12:17:12.429016Z",
+        "total_ips": 777473,
+        "total_domains": 17424790,
         "high_confidence_ips": 11539
       }
     ]
